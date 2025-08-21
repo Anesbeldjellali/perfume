@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prouduct</title>
+    <style>
+    *{
+        margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body{
+        display: flex; justify-content: center; align-items: center; min-height: 100vh; background: #f5f5f5;
+    }
+    .content{
+        width: 100%; max-width: 600px; min-width: 280px;
+        display: flex; box-shadow: 1px -1px 12px 0px #ccc; border-radius: 8px; background: #fff;
+        overflow: hidden;
+    }
+    .content .pro{
+        width: 50%; background: url(imagedes.jpg) center center/cover no-repeat;
+        min-height: 300px;
+    }
+    .content .disc{
+        width: 50%; margin: 15px; padding: 24px 18px;
+        display: flex; flex-direction: column; justify-content: center;
+    }
+    .content .disc h4{
+        color: #808080; font-size: 18px; margin-bottom: 12px; font-weight: 800;
+    }
+    .content .disc h2{
+        font-size: 32px; margin-bottom: 12px; font-weight: 700;
+    }
+    .content .disc p{
+        font-size: 18px; color: #808080; margin-bottom: 12px; font-weight: 600;
+    }
+    .disc .spans{
+        width: 100%; margin-bottom: 12px;
+    }
+    .disc .spans .org{
+        font-size: 32px; margin-right: 5px; color: green;
+    }
+    .disc .spans .old{
+        color: #ff0000; padding: 1px;
+    }
+    .disc button{
+        border: none; outline: none; padding: 14px;
+        font-weight: 900; background: #008000; color: #ffffff; cursor: pointer;
+        transition: all 0.3s ease; width: 100%; border-radius: 8px; display: flex; align-items: center; justify-content: center;
+        gap: 8px;
+    }
+    .disc button:hover {
+        background: #006400;
+        transform: scale(1.03);
+    }
+    .disc img{
+        padding-right: 5px;
+        width: 20px; height: 20px;
+    }
+    @media (max-width: 768px) {
+        .content {
+            flex-direction: column;
+            max-width: 95vw;
+        }
+        .content .pro,
+        .content .disc {
+            width: 100%;
+        }
+        .content .pro {
+            background: url(imagemob.jpg) center center/cover no-repeat;
+            min-height: 200px;
+        }
+        .content .disc {
+            margin-left: 0;
+            padding: 20px 12px;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <div class="pro"></div>
+        <div class="disc">
+            <h4>PERFUME</h4>
+            <h2><strong>GABRIELLE CHANEL PARIS</strong></h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. In cum quia rem dicta magni modi</p>
+            <div class="spans">
+                <span class="org">$14.99</span>
+                <span class="old"><s>$18.99</s></span>
+            </div>
+            <button><img src="icon-cart.svg" alt="">Order Now</button>
+        </div>
+    </div>
+</body>
+</html>
